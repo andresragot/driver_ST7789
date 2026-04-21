@@ -1,0 +1,16 @@
+version: "1.0.0"
+description: "C++ driver for the ST7789 SPI LCD panel (320x240, RGB565) on ESP32. Inherits from andresragot/driver_lcd."
+license: "MIT"
+url: "https://github.com/andresragot/driver_ST7789"
+repository: "https://github.com/andresragot/driver_ST7789.git"
+targets:
+  - esp32
+  - esp32s2
+  - esp32s3
+  - esp32c3
+  - esp32p4
+dependencies:
+  idf:
+    version: ">=5.4.1"
+  andresragot/driver_lcd:
+    version: "^1.0.0"
